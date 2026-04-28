@@ -1,0 +1,8 @@
+streamlit
+ultralytics
+opencv-python
+numpy
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers

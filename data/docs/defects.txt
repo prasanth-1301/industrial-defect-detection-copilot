@@ -1,0 +1,8 @@
+Scratch defect:
+Occurs due to surface damage during handling or friction.
+
+Crack defect:
+Caused by stress, fatigue, or material failure.
+
+Dent defect:
+Happens due to impact or external force.
